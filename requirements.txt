@@ -1,0 +1,26 @@
+# PHAM Blockchain Requirements
+
+# Core
+python>=3.8
+
+# Cryptography
+hashlib  # Built-in (SHA-256 hashing)
+
+# Data handling
+json  # Built-in (blockchain data)
+
+# Code analysis
+ast  # Built-in (AST signal)
+
+# Optional: For future Web3 integration
+# web3>=6.0.0
+# eth-account>=0.8.0
+
+# Optional: For colored terminal output
+# colorama>=0.4.6
+
+# Development
+# pytest>=7.0.0
+# black>=22.0.0
+# flake8>=4.0.0
+
